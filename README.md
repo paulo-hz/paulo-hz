@@ -4,7 +4,7 @@ Electronics & Telecom Engineering student, somewhere **between signal and code**
 I like hardware, RF, embedded systems and cloud development.
 
 ## 🔭 Currently
-- 💼 Software development internship (Java, Spring Boot)
+- 💼 Software development internship (Angular, Spring Boot)
 - 🏠 Building and improving my Raspberry Pi homelab
 - 📡 Working on RF and electronic product design projects
 
